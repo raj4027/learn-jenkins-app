@@ -112,7 +112,7 @@ pipeline {
                 stage('E2E Test') {
                     agent {
                         docker {
-                            image 'mcr.microsoft.com/playwright:v1.39.0-janmy'
+                            image 'mcr.microsoft.com/playwright:v1.64.1-noble'
                             reuseNode true
                         }
                     }
