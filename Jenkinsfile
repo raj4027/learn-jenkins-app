@@ -128,6 +128,22 @@ pipeline {
                 }
             }
         }
+        stage('Deploy') {
+            agent {
+                docker {
+                    image 'node:18-alpine'
+                    reuseNode true
+                }  
+            }
+            steps {
+               sh '''
+                    echo "Deploying the application..."
+                    # Add your deployment commands here
+                    npm install -g netlify-cli
+                    netlify --version
+               '''
+            }
+        }
        /* stage('Test') {
             agent {
                 docker {
