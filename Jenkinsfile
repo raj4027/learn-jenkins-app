@@ -141,6 +141,7 @@ pipeline {
                     # Add your deployment commands here
                     npm install -g netlify-cli
                     netlify --version
+                    echo "Deploying to Netlify..."
                '''
             }
         }
